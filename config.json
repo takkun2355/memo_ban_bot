@@ -1,0 +1,5 @@
+{
+  "MAX_KICK_COUNT": 2,
+  "MAX_BAN_COUNT": 3,
+  "INSTANT_KICK_MODE": false
+}

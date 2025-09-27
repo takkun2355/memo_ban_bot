@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.env
+.env.*
+.git
+.gitignore
+state.json
+whitelist.json
+node_modules
+.vscode
